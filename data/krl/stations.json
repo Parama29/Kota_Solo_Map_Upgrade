@@ -1,0 +1,106 @@
+[
+  {
+    "id": "yogyakarta",
+    "name": "Stasiun Yogyakarta (Tugu)",
+    "short": "Yogyakarta",
+    "urutan": 1,
+    "lat": -7.789069,
+    "lng": 110.363412
+  },
+  {
+    "id": "lempuyangan",
+    "name": "Stasiun Lempuyangan",
+    "short": "Lempuyangan",
+    "urutan": 2,
+    "lat": -7.79093,
+    "lng": 110.375253
+  },
+  {
+    "id": "maguwo",
+    "name": "Stasiun Maguwo",
+    "short": "Maguwo",
+    "urutan": 3,
+    "lat": -7.785869,
+    "lng": 110.435728
+  },
+  {
+    "id": "brambanan",
+    "name": "Stasiun Brambanan",
+    "short": "Brambanan",
+    "urutan": 4,
+    "lat": -7.75549,
+    "lng": 110.495086
+  },
+  {
+    "id": "srowot",
+    "name": "Stasiun Srowot",
+    "short": "Srowot",
+    "urutan": 5,
+    "lat": -7.747971,
+    "lng": 110.537617
+  },
+  {
+    "id": "klaten",
+    "name": "Stasiun Klaten",
+    "short": "Klaten",
+    "urutan": 6,
+    "lat": -7.712613,
+    "lng": 110.603348
+  },
+  {
+    "id": "ceper",
+    "name": "Stasiun Ceper",
+    "short": "Ceper",
+    "urutan": 7,
+    "lat": -7.671389,
+    "lng": 110.6625
+  },
+  {
+    "id": "delanggu",
+    "name": "Stasiun Delanggu",
+    "short": "Delanggu",
+    "urutan": 8,
+    "lat": -7.625806,
+    "lng": 110.709333
+  },
+  {
+    "id": "gawok",
+    "name": "Stasiun Gawok",
+    "short": "Gawok",
+    "urutan": 9,
+    "lat": -7.589889,
+    "lng": 110.749722
+  },
+  {
+    "id": "purwosari",
+    "name": "Stasiun Purwosari",
+    "short": "Purwosari",
+    "urutan": 10,
+    "lat": -7.567083,
+    "lng": 110.796306
+  },
+  {
+    "id": "solo-balapan",
+    "name": "Stasiun Solo Balapan",
+    "short": "Solo Balapan",
+    "urutan": 11,
+    "lat": -7.557,
+    "lng": 110.821389
+  },
+  {
+    "id": "solo-jebres",
+    "name": "Stasiun Solo Jebres",
+    "short": "Solo Jebres",
+    "urutan": 12,
+    "lat": -7.561583,
+    "lng": 110.838389
+  },
+  {
+    "id": "palur",
+    "name": "Stasiun Palur",
+    "short": "Palur",
+    "urutan": 13,
+    "lat": -7.561667,
+    "lng": 110.874167
+  }
+]

@@ -1,0 +1,1262 @@
+[
+    {
+        "id": 1,
+        "name": "Masjid Agung Kraton Surakarta",
+        "category": "Wisata Religi",
+        "description": "Masjid bersejarah yang berkaitan dengan Keraton Kasunanan Surakarta dan tradisi keislaman keraton. Bangunan ini tercatat sebagai cagar budaya Kota Surakarta.",
+        "tags": [
+            "masjid",
+            "kraton",
+            "islam",
+            "keraton",
+            "sejarah",
+            "religi"
+        ],
+        "latitude": -7.5744033,
+        "longitude": 110.8265936,
+        "image_url": "assets/images/religi/masjid-agung.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Masjid Al Wustho Mangkunegaran",
+        "category": "Wisata Religi",
+        "description": "Masjid bersejarah yang berhubungan dengan lingkungan Mangkunegaran. Bangunan memiliki karakter arsitektur Jawa dan unsur Eropa serta menjadi tempat ibadah masyarakat.",
+        "tags": [
+            "masjid",
+            "mangkunegaran",
+            "islam",
+            "pura",
+            "religi"
+        ],
+        "latitude": -7.5654454,
+        "longitude": 110.8214387,
+        "image_url": "assets/images/religi/masjid-al-wustho.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Solo Balapan + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Masjid Raya Sheikh Zayed Solo Surakarta",
+        "category": "Wisata Religi",
+        "description": "Masjid raya dengan arsitektur yang terinspirasi Masjid Sheikh Zayed di Abu Dhabi. Selain sebagai pusat ibadah, masjid ini menjadi tujuan kunjungan religi dan arsitektur.",
+        "tags": [
+            "masjid",
+            "sheikh zayed",
+            "islam",
+            "modern",
+            "megah",
+            "religi"
+        ],
+        "latitude": -7.5549587,
+        "longitude": 110.8270355,
+        "image_url": "assets/images/religi/masjid-raya.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Manahan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-14rb"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Masjid Laweyan",
+        "category": "Wisata Religi",
+        "description": "Masjid bersejarah yang penting dalam perkembangan Islam di kawasan Laweyan dan memiliki hubungan dengan sejarah kerajaan-kerajaan Jawa. Bangunan tercatat sebagai cagar budaya.",
+        "tags": [
+            "masjid",
+            "laweyan",
+            "islam",
+            "batik",
+            "sejarah",
+            "religi"
+        ],
+        "latitude": -7.571462,
+        "longitude": 110.792558,
+        "image_url": "assets/images/religi/masjid-laweyan.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Vihara Dhamma Sundara",
+        "category": "Wisata Religi",
+        "description": "Kompleks vihara Buddha yang terdiri dari gedung utama Dhammasala dan bangunan candi putih. Selain berfungsi sebagai tempat ibadah, kompleks ini memiliki nilai arsitektur dan budaya.",
+        "tags": [
+            "vihara",
+            "buddha",
+            "meditasi",
+            "religi",
+            "damai"
+        ],
+        "latitude": -7.5698423,
+        "longitude": 110.8487998,
+        "image_url": "assets/images/religi/vihara-dhamma.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Jebres",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Pura Indraprasta",
+        "category": "Wisata Religi",
+        "description": "Pura Hindu di permukiman Mutihan, Laweyan, yang dibangun pada 1986 dan memiliki halaman Madya Mandala serta Mandala Utama.",
+        "tags": [
+            "pura",
+            "hindu",
+            "bali",
+            "religi",
+            "sakral"
+        ],
+        "latitude": -7.5653241,
+        "longitude": 110.7871019,
+        "image_url": "assets/images/religi/pura-indraprastra.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "TITD Poo An Kiong",
+        "category": "Wisata Religi",
+        "description": "Kelenteng bersejarah berciri arsitektur Tionghoa dan terdaftar sebagai bangunan cagar budaya Kota Surakarta.",
+        "tags": [
+            "kelenteng",
+            "tri dharma",
+            "tionghoa",
+            "religi",
+            "budaya"
+        ],
+        "latitude": -7.5748026,
+        "longitude": 110.8228019,
+        "image_url": "assets/images/religi/klenteng-poo.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Gereja Kristen Jawa Margoyudan",
+        "category": "Wisata Religi",
+        "description": "Gereja Kristen Jawa di kawasan Margoyudan yang memiliki nilai sejarah bagi komunitas Kristen di Surakarta. Bangunan ini merupakan rumah ibadah aktif; kunjungan wisata arsitektur memerlukan penghormatan terhadap kegiatan jemaat.",
+        "tags": [
+            "gereja",
+            "kristen",
+            "jawa",
+            "sejarah",
+            "religi"
+        ],
+        "latitude": -7.5583272,
+        "longitude": 110.8295303,
+        "image_url": "assets/images/religi/gereja-jawa.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Manahan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-14rb"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Gereja Katolik Paroki Santo Petrus, Purwosari Gendengan",
+        "category": "Wisata Religi",
+        "description": "Gereja Katolik di kawasan Purwosari/Gendengan yang melayani umat paroki setempat. Gereja ini aktif untuk misa dan kegiatan pastoral; bukan ruang wisata bebas.",
+        "tags": [
+            "gereja",
+            "katolik",
+            "santo petrus",
+            "kolonial",
+            "religi"
+        ],
+        "latitude": -7.5651094,
+        "longitude": 110.8062759,
+        "image_url": "assets/images/religi/gereja-st.petrus.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Purwosari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Purwosari + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Gereja Katolik Paroki Santo Antonius Padua, Purbayan",
+        "category": "Wisata Religi",
+        "description": "Gereja Katolik bersejarah di kawasan Purbayan/Kampung Baru, Kecamatan Pasar Kliwon, yang melayani umat paroki dan kegiatan pastoral.",
+        "tags": [
+            "gereja",
+            "katolik",
+            "santo antonius",
+            "purbayan",
+            "religi"
+        ],
+        "latitude": -7.5687813,
+        "longitude": 110.8298146,
+        "image_url": "assets/images/religi/gereja-st.antonius.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Gereja Katolik Paroki Santa Perawan Maria Regina, Purbowardayan",
+        "category": "Wisata Religi",
+        "description": "Gereja Katolik di Kelurahan Tegalharjo, Kecamatan Jebres, yang menjadi pusat paroki dan kegiatan umat di kawasan Purbowardayan.",
+        "tags": [
+            "gereja",
+            "katolik",
+            "maria regina",
+            "modern",
+            "religi"
+        ],
+        "latitude": -7.5592515,
+        "longitude": 110.8353547,
+        "image_url": "assets/images/religi/gereja-maria.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-14rb"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Astana Oetara (Museum & Situs Cagar Budaya K.G.P.A.A. Mangkunegara VI)",
+        "category": "Wisata Religi",
+        "description": "Museum hidup dan situs makam keluarga Mangkunegaran yang menyimpan warisan sejarah KGPAA Mangkunegara VI. Situs ini dibuka untuk publik melalui sistem pendaftaran dan memiliki aturan dokumentasi khusus.",
+        "tags": [
+            "astana",
+            "mangkunegaran",
+            "makam",
+            "museum",
+            "cagar budaya",
+            "religi"
+        ],
+        "latitude": -7.5473069,
+        "longitude": 110.8237853,
+        "image_url": "assets/images/religi/astana-oetara.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 11rb-17rb"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Langgar Merdeka Laweyan",
+        "category": "Wisata Religi",
+        "description": "Langgar bersejarah di Kampung Batik Laweyan yang berdiri pada 1942–1946 dan menjadi bagian penting dari kehidupan keagamaan masyarakat setempat. Bangunan tercatat sebagai cagar budaya.",
+        "tags": [
+            "langgar",
+            "laweyan",
+            "islam",
+            "batik",
+            "sejarah",
+            "religi"
+        ],
+        "latitude": -7.568764,
+        "longitude": 110.7934263,
+        "image_url": "assets/images/religi/langgar-merdeka-laweyan.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 13rb-19rb"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Pasar Klewer",
+        "category": "Wisata Belanja",
+        "description": "Pasar tekstil dan batik utama di kawasan Keraton Surakarta. Menjual kain batik, pakaian jadi, lurik, songket, kebaya, aksesori, dan produk tekstil lainnya. Terdiri atas bangunan Pasar Klewer Barat dan Timur.",
+        "tags": [
+            "pasar",
+            "batik",
+            "tekstil",
+            "grosir",
+            "oleh-oleh",
+            "belanja"
+        ],
+        "latitude": -7.5753702,
+        "longitude": 110.8267448,
+        "image_url": "assets/images/belanja/pasar-klewer.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Pasar Gede Hardjonagoro",
+        "category": "Wisata Belanja",
+        "description": "Pasar tradisional bersejarah yang menjadi pusat perdagangan kebutuhan harian, bahan pangan, jajanan, dan kuliner khas Solo. Bangunannya juga memiliki nilai arsitektur dan menjadi salah satu landmark kota.",
+        "tags": [
+            "pasar",
+            "tradisional",
+            "kuliner",
+            "jajanan",
+            "karsten",
+            "belanja"
+        ],
+        "latitude": -7.569377,
+        "longitude": 110.8315563,
+        "image_url": "assets/images/belanja/pasar-gede-hardjonagoro.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Pasar Gede",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 8rb-14rb"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Pasar Legi",
+        "category": "Wisata Belanja",
+        "description": "Pasar rakyat berskala besar yang menjadi pusat perdagangan bahan pangan, hasil pertanian, kebutuhan pokok, dan aktivitas ekonomi warga Surakarta.",
+        "tags": [
+            "pasar",
+            "tradisional",
+            "sembako",
+            "jajanan",
+            "belanja"
+        ],
+        "latitude": -7.5626552,
+        "longitude": 110.8247223,
+        "image_url": "assets/images/belanja/pasar-legi.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "PASAR JONGKE",
+        "category": "Wisata Belanja",
+        "description": "Pasar rakyat di wilayah barat Surakarta yang telah direvitalisasi dan menampung pedagang berbagai komoditas. Lantai dan zona pasar melayani kebutuhan pangan, pakaian, perlengkapan rumah tangga, dan produk lain.",
+        "tags": [
+            "pasar",
+            "tradisional",
+            "laweyan",
+            "lokal",
+            "belanja"
+        ],
+        "latitude": -7.5675534,
+        "longitude": 110.7892989,
+        "image_url": "assets/images/belanja/pasar-jongke.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 13rb-19rb"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Pasar Triwindu",
+        "category": "Wisata Belanja",
+        "description": "Pasar barang antik yang menawarkan benda koleksi seperti koin, keramik, radio, jam, peralatan rumah tangga lama, wayang, topeng, dan barang vintage. Pasar ini terletak dekat Pura Mangkunegaran.",
+        "tags": [
+            "pasar",
+            "antik",
+            "barang lawas",
+            "kerajinan",
+            "mangkunegaran",
+            "belanja"
+        ],
+        "latitude": -7.5691764,
+        "longitude": 110.8225383,
+        "image_url": "assets/images/belanja/pasar-triwindu.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Jayengan Kampoeng Permata",
+        "category": "Wisata Belanja",
+        "description": "Kawasan Jayengan dikenal dengan aktivitas perdagangan dan kerajinan perhiasan/batu permata. Merupakan kawasan usaha dan komunitas, bukan satu toko atau satu bangunan wisata.",
+        "tags": [
+            "permata",
+            "perhiasan",
+            "batu mulia",
+            "jayengan",
+            "belanja"
+        ],
+        "latitude": -7.575797,
+        "longitude": 110.8202906,
+        "image_url": "assets/images/belanja/jayengan-kampoeng-permata.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Batik Keris Heritage",
+        "category": "Wisata Belanja",
+        "description": "Batik Keris merupakan perusahaan batik dan kerajinan yang memproduksi serta menjual produk batik dan kerajinan Nusantara.",
+        "tags": [
+            "batik",
+            "heritage",
+            "galeri",
+            "oleh-oleh",
+            "belanja",
+            "experience",
+            "sejarah"
+        ],
+        "latitude": -7.5642782,
+        "longitude": 110.7992539,
+        "image_url": "assets/images/belanja/batik-keris-heritage.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Purwosari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Purwosari + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "House Of Danar Hadi",
+        "category": "Wisata Belanja",
+        "description": "Kompleks museum batik yang menempati nDalem Wuryoningratan, rumah bersejarah dengan unsur arsitektur Jawa dan Eropa. Menampilkan koleksi batik dari berbagai wilayah dan periode serta menjadi bagian dari kompleks usaha/galeri Danar Hadi. Kompleks ini juga memuat galeri/toko dan produk batik Danar Hadi.",
+        "tags": [
+            "batik",
+            "museum",
+            "danar hadi",
+            "galeri",
+            "belanja",
+            "experience",
+            "sejarah"
+        ],
+        "latitude": -7.5687523,
+        "longitude": 110.8163603,
+        "image_url": "assets/images/belanja/house-of-danar-hadi.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Kampung Batik Laweyan",
+        "category": "Wisata Belanja",
+        "description": "Kawasan sentra batik dan cagar budaya yang dikenal dengan rumah saudagar batik, gang sempit, tembok tinggi, arsitektur perpaduan Jawa, Eropa, Tionghoa, dan Islam, serta kegiatan produksi batik. Pengunjung dapat mengikuti workshop atau tur melalui pengelola/pelaku usaha.",
+        "tags": [
+            "batik",
+            "laweyan",
+            "kampung wisata",
+            "workshop",
+            "belanja",
+            "experience"
+        ],
+        "latitude": -7.5700737,
+        "longitude": 110.7977996,
+        "image_url": "assets/images/belanja/kampung-batik-laweyan.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "name": "Kampung Batik Kauman",
+        "category": "Wisata Belanja",
+        "description": "Kampung batik di pusat Kota Surakarta yang secara historis berkaitan dengan lingkungan abdi dalem Keraton Kasunanan. Dikenal dengan batik bermotif klasik dan rumah produksi; pengunjung dapat melihat proses produksi atau mengikuti pelatihan melalui pengelola/pelaku usaha.",
+        "tags": [
+            "batik",
+            "kauman",
+            "kampung wisata",
+            "keraton",
+            "belanja",
+            "experience"
+        ],
+        "latitude": -7.5733936,
+        "longitude": 110.8263087,
+        "image_url": "assets/images/belanja/kampung-batik-kauman.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "name": "Sentra IKM Mebel Sri kayu",
+        "category": "Wisata Belanja",
+        "description": "Sentra industri kecil dan menengah furnitur di kawasan Gilingan. Tempat ini berfungsi sebagai pusat workshop/produksi, layanan usaha, serta pameran atau penjualan produk mebel; bukan otomatis ruang pamer wisata yang buka setiap hari.",
+        "tags": [
+            "mebel",
+            "furnitur",
+            "kayu",
+            "ikm",
+            "belanja"
+        ],
+        "latitude": -7.5567312,
+        "longitude": 110.8329099,
+        "image_url": "assets/images/belanja/sentra-ikm-mebel-sri-kayu.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "name": "Solo Paragon Mall",
+        "category": "Wisata Belanja",
+        "description": "Pusat perbelanjaan modern yang terhubung dengan kompleks Solo Paragon Hotel & Residences. Menyediakan tenant ritel, kuliner, dan hiburan.",
+        "tags": [
+            "mall",
+            "modern",
+            "kuliner",
+            "hiburan",
+            "belanja"
+        ],
+        "latitude": -7.5624118,
+        "longitude": 110.8100122,
+        "image_url": "assets/images/belanja/solo-paragon-mall.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Manahan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 11rb-17rb"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "name": "NEO Solo Grand Mall",
+        "category": "Wisata Belanja",
+        "description": "Pusat perbelanjaan modern di koridor Jalan Slamet Riyadi dengan tenant ritel, makanan-minuman, dan hiburan.",
+        "tags": [
+            "mall",
+            "modern",
+            "kuliner",
+            "hiburan",
+            "belanja"
+        ],
+        "latitude": -7.5667758,
+        "longitude": 110.8074996,
+        "image_url": "assets/images/belanja/neo-solo-grand-mall.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Purwosari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Purwosari + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 11rb-17rb"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "name": "Solo Square Mall",
+        "category": "Wisata Belanja",
+        "description": "Pusat perbelanjaan dan gaya hidup di sisi barat Jalan Slamet Riyadi dengan tenant ritel, layanan, dan kuliner.",
+        "tags": [
+            "mall",
+            "modern",
+            "kuliner",
+            "keluarga",
+            "belanja"
+        ],
+        "latitude": -7.5610763,
+        "longitude": 110.7884408,
+        "image_url": "assets/images/belanja/solo-square-mall.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 13rb-19rb"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "name": "Solo Safari",
+        "category": "Wisata Experience",
+        "description": "Taman satwa dan rekreasi keluarga yang menggabungkan pengamatan satwa, edukasi konservasi, dan aktivitas rekreasi.",
+        "tags": [
+            "kebun binatang",
+            "satwa",
+            "keluarga",
+            "edukasi",
+            "bengawan solo",
+            "experience"
+        ],
+        "latitude": -7.5643553,
+        "longitude": 110.8586618,
+        "image_url": "assets/images/experience/solo-safari.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Jebres",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Taman Balekambang Surakarta",
+        "category": "Wisata Experience",
+        "description": "Taman kota bersejarah yang didirikan pada masa Mangkunegara VII. Setelah revitalisasi, taman memiliki ruang terbuka hijau dan fasilitas rekreasi keluarga serta kegiatan budaya.",
+        "tags": [
+            "taman",
+            "mangkunegaran",
+            "rekreasi",
+            "keluarga",
+            "alam",
+            "experience"
+        ],
+        "latitude": -7.5535395,
+        "longitude": 110.8099885,
+        "image_url": "assets/images/experience/taman-balekambang-surakarta.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Manahan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 11rb-17rb"
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "name": "Gedung Wayang Orang Sriwedari",
+        "category": "Wisata Experience",
+        "description": "Tempat pertunjukan wayang orang tradisional Jawa yang menjadi salah satu ruang pelestarian seni pertunjukan Surakarta. Pengunjung dapat menyaksikan lakon yang dijadwalkan pengelola.",
+        "tags": [
+            "wayang orang",
+            "sriwedari",
+            "pertunjukan",
+            "seni",
+            "budaya",
+            "experience"
+        ],
+        "latitude": -7.5693693,
+        "longitude": 110.8125044,
+        "image_url": "assets/images/experience/gedung-wayang-orang-sriwedari.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "name": "Tumurun Museum",
+        "category": "Wisata Experience",
+        "description": "Museum seni modern dan kontemporer yang menampilkan karya seni rupa dalam pameran tematik dan koleksi permanen. Jenis pameran, durasi sesi, serta tiket dapat berubah mengikuti agenda museum.",
+        "tags": [
+            "museum",
+            "seni",
+            "koleksi",
+            "budaya",
+            "experience"
+        ],
+        "latitude": -7.5704316,
+        "longitude": 110.8164131,
+        "image_url": "assets/images/experience/tumurun-museum.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "name": "Tahir Solo Museum",
+        "category": "Wisata Experience",
+        "description": "Museum di kompleks Pedaringan yang menghadirkan ruang edukasi sains, teknologi, inovasi, dan budaya.",
+        "tags": [
+            "museum",
+            "seni",
+            "koleksi",
+            "pameran",
+            "experience"
+        ],
+        "latitude": -7.5560941,
+        "longitude": 110.8495577,
+        "image_url": "assets/images/experience/tahir-solo-museum.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Jebres",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 11rb-17rb"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "name": "Keraton Kasunanan Surakarta Hadiningrat",
+        "category": "Wisata Sejarah",
+        "description": "Kompleks istana Kasunanan yang didirikan pada masa Pakubuwono II pada 1744–1745 dan menjadi pusat warisan budaya Jawa di Surakarta. Area yang dapat dikunjungi wisatawan terbatas pada ruang publik/museum yang dibuka pengelola; kediaman keluarga keraton bukan area bebas kunjungan.",
+        "tags": [
+            "keraton",
+            "kasunanan",
+            "istana",
+            "museum",
+            "budaya",
+            "sejarah"
+        ],
+        "latitude": -7.5777426,
+        "longitude": 110.8279099,
+        "image_url": "assets/images/sejarah/keraton-kasunanan-surakarta-hadiningrat.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "name": "Pura Mangkunegaran",
+        "category": "Wisata Sejarah",
+        "description": "Kompleks kediaman dan pusat kebudayaan Mangkunegaran dengan arsitektur Jawa yang dipadukan unsur Eropa. Kunjungan wisata dilakukan dengan tur berpemandu dan mengikuti sesi yang ditetapkan pengelola.",
+        "tags": [
+            "pura",
+            "mangkunegaran",
+            "istana",
+            "pendopo",
+            "museum",
+            "sejarah"
+        ],
+        "latitude": -7.5667848,
+        "longitude": 110.8229253,
+        "image_url": "assets/images/sejarah/pura-mangkunegaran.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Solo Balapan + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "name": "Loji Gandrung",
+        "category": "Wisata Sejarah",
+        "description": "Bangunan cagar budaya bergaya Indische yang menjadi rumah dinas Wali Kota Surakarta. Nilai utamanya adalah arsitektur dan sejarah pemerintahan kota; bangunan ini bukan museum dengan jam kunjungan wisata reguler.",
+        "tags": [
+            "kolonial",
+            "loji",
+            "arsitektur",
+            "heritage",
+            "sejarah"
+        ],
+        "latitude": -7.5669623,
+        "longitude": 110.8095059,
+        "image_url": "assets/images/sejarah/loji-gandrung.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Purwosari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Purwosari + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "name": "Gedung Djoeang 45",
+        "category": "Wisata Sejarah",
+        "description": "Bangunan bersejarah yang dikembangkan sebagai ruang kunjungan, kegiatan kreatif, serta area kuliner.",
+        "tags": [
+            "perjuangan",
+            "kemerdekaan",
+            "1945",
+            "gedung bersejarah",
+            "sejarah"
+        ],
+        "latitude": -7.5737524,
+        "longitude": 110.8322289,
+        "image_url": "assets/images/sejarah/gedung-djoeang-45.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "name": "Museum Radya Pustaka",
+        "category": "Wisata Sejarah",
+        "description": "Museum yang didirikan pada 1890 dan menyimpan naskah, pustaka lama, serta benda-benda bersejarah. Lebih tepat disebut salah satu museum tertua di Indonesia daripada membuat klaim superlatif tanpa menyebut dasar pembanding.",
+        "tags": [
+            "museum",
+            "radya pustaka",
+            "sriwedari",
+            "koleksi",
+            "naskah",
+            "sejarah"
+        ],
+        "latitude": -7.568643,
+        "longitude": 110.814418,
+        "image_url": "assets/images/sejarah/museum-radya-pustaka.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "name": "Museum Keris Nusantara",
+        "category": "Wisata Sejarah",
+        "description": "Museum khusus yang mengoleksi dan mengedukasi pengunjung tentang keris sebagai warisan budaya Indonesia, termasuk bentuk, fungsi, filosofi, dan perkembangan keris.",
+        "tags": [
+            "museum",
+            "keris",
+            "pusaka",
+            "budaya",
+            "sejarah"
+        ],
+        "latitude": -7.5691921,
+        "longitude": 110.8109919,
+        "image_url": "assets/images/sejarah/museum-keris-nusantara.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Sriwedari",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "name": "Dalem Hardjonegaran /Batik Go Tik Swan",
+        "category": "Wisata Sejarah",
+        "description": "Rumah tinggal dan tempat berkarya Panembahan Hardjonegara (Go Tik Swan), tokoh penting dalam perkembangan batik Indonesia. Kompleks ini memuat kegiatan produksi batik dan koleksi artefak budaya; kunjungan perlu janji terlebih dahulu.",
+        "tags": [
+            "dalem",
+            "batik",
+            "go tik swan",
+            "heritage",
+            "budaya",
+            "sejarah"
+        ],
+        "latitude": -7.5768833,
+        "longitude": 110.8220243,
+        "image_url": "assets/images/sejarah/dalem-hardjonegaran-batik-go-tik-swan.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "name": "Dalem Joyokusuman",
+        "category": "Wisata Sejarah",
+        "description": "Bangunan cagar budaya/rumah budaya yang berkaitan dengan lingkungan Keraton Surakarta.",
+        "tags": [
+            "dalem",
+            "bangsawan",
+            "keraton",
+            "heritage",
+            "sejarah"
+        ],
+        "latitude": -7.5811553,
+        "longitude": 110.8238604,
+        "image_url": "assets/images/sejarah/dalem-joyokusuman.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 10rb-16rb"
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "name": "Ndalem Priyosuhartan",
+        "category": "Wisata Sejarah",
+        "description": "Bangunan bekas kediaman pengusaha batik dengan elemen arsitektur rumah saudagar. Akan tetapi, data terbaru Solo Investment Forum menampilkannya sebagai aset Pemkot yang ditawarkan untuk pengembangan, antara lain sebagai boutique hotel; tidak ada bukti memadai bahwa tempat ini beroperasi sebagai destinasi wisata publik reguler.",
+        "tags": [
+            "ndalem",
+            "laweyan",
+            "rumah jawa",
+            "heritage",
+            "sejarah"
+        ],
+        "latitude": -7.5684477,
+        "longitude": 110.7976673,
+        "image_url": "assets/images/sejarah/ndalem-priyosuhartan.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Laweyan",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 12rb-18rb"
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "name": "Monumen Pers Nasional",
+        "category": "Wisata Sejarah",
+        "description": "Museum khusus yang menyimpan artefak dan dokumentasi sejarah pers Indonesia, termasuk koran, majalah, kamera, mesin ketik, dan benda terkait perkembangan media.",
+        "tags": [
+            "museum",
+            "pers",
+            "jurnalistik",
+            "sejarah",
+            "arsip"
+        ],
+        "latitude": -7.5650984,
+        "longitude": 110.818085,
+        "image_url": "assets/images/sejarah/monumen-pers-nasional.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 1 Palur-Mangkunegaran",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "krl",
+                "description": "Stasiun Solo Balapan + jalan kaki",
+                "fare": "Rp 8.000"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "name": "Kampung Wisata Budaya Baluwarti",
+        "category": "Wisata Sejarah",
+        "description": "Kawasan permukiman bersejarah di dalam lingkungan benteng Keraton Surakarta, yang menyimpan tradisi, pola permukiman, dan bangunan berkarakter Jawa. Sebaiknya dipahami sebagai kawasan/lingkungan budaya, bukan satu objek wisata berpintu.",
+        "tags": [
+            "kampung wisata",
+            "baluwarti",
+            "keraton",
+            "budaya",
+            "sejarah"
+        ],
+        "latitude": -7.5756088,
+        "longitude": 110.8247214,
+        "image_url": "assets/images/sejarah/kampung-wisata-budaya-baluwarti.webp",
+        "options": [
+            {
+                "mode": "bst",
+                "description": "Koridor 2 Kartasura-Gladag",
+                "fare": "Rp 3.700"
+            },
+            {
+                "mode": "ojol",
+                "description": "Dari lokasi Anda",
+                "fare": "Rp 9rb-15rb"
+            }
+        ]
+    }
+]
